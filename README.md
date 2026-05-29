@@ -1,59 +1,140 @@
-# UserManagerApp
+````md
+# User Manager App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.12.
+## 📌 Descripción
 
-## Development server
+User Manager App es una aplicación desarrollada con Angular que implementa operaciones CRUD (Crear, Leer, Actualizar y Eliminar) de usuarios utilizando Axios para realizar peticiones HTTP asíncronas.
 
-To start a local development server, run:
+La aplicación consume la API pública ReqRes para mostrar y manipular información de usuarios mediante una interfaz dinámica e interactiva.
 
-```bash
-ng serve
-```
+---
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+# 🚀 Tecnologías utilizadas
 
-## Code scaffolding
+- Angular 16+
+- TypeScript
+- Axios
+- HTML5
+- CSS3
+- Node.js
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+# 📂 Funcionalidades
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+✅ Mostrar usuarios desde API REST  
+✅ Actualizar usuarios  
+✅ Eliminar usuarios  
+✅ Refrescar usuarios desde la API  
+✅ Consumo de API con Axios  
+✅ Formularios con Angular  
+✅ Componentes standalone  
 
-```bash
-ng generate --help
-```
+---
 
-## Building
+# 🌐 API utilizada
 
-To build the project run:
+https://reqres.in/
 
-```bash
-ng build
-```
+---
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+# ⚙️ Instalación y ejecución
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+## 1️⃣ Clonar el repositorio
 
 ```bash
-ng e2e
+git clone URL_DEL_REPOSITORIO
+````
+
+---
+
+## 2️⃣ Entrar al proyecto
+
+```bash
+cd user-manager-app
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## 3️⃣ Instalar dependencias
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```bash
+npm install
+```
+
+---
+
+## 4️⃣ Instalar Axios
+
+```bash
+npm install axios
+```
+
+---
+
+## 5️⃣ Ejecutar el proyecto
+
+```bash
+ng serve -o
+```
+
+---
+
+# 🖥️ Acceso
+
+Abrir en el navegador:
+
+```text
+http://localhost:4200
+```
+
+---
+
+# 📁 Estructura del proyecto
+
+```text
+src/
+ ├── app/
+ │    ├── components/
+ │    │     ├── user-form/
+ │    │     └── user-list/
+ │    ├── services/
+ │    │     └── user.service.ts
+ │    ├── app.component.ts
+ │    └── app.config.ts
+```
+
+---
+
+# 🔑 Configuración de API KEY
+
+La API ReqRes requiere una API KEY para funcionar.
+
+Se agregó el siguiente header en Axios:
+
+```typescript
+'x-api-key': 'free_user_3ENyORUFgDfpjmWTvau9dvRRQKp'
+```
+
+---
+
+
+# 🧠 Aprendizajes obtenidos
+
+Durante esta práctica se aprendió a:
+
+* Consumir APIs REST en Angular
+* Utilizar Axios para peticiones HTTP
+* Implementar operaciones CRUD
+* Manejar formularios y eventos
+* Trabajar con componentes standalone
+* Actualizar dinámicamente la interfaz
+
+---
+
+# 👨‍💻 Autor
+
+Wendolyn Moran
+
+```
+```

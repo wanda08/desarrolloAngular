@@ -1,0 +1,65 @@
+<div class="container">
+
+  <h1>Gestor de Usuarios</h1>
+
+  <app-user-form
+    [user]="selectedUser"
+    [editMode]="editMode"
+    (save)="saveUser($event)">
+  </app-user-form>
+
+  <button
+  class="refresh-btn"
+  (click)="refreshUsers()">
+  Refrescar Usuarios
+  </button>
+
+  <table>
+
+    <thead>
+
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Apellido</th>
+        <th>Correo</th>
+        <th>Acciones</th>
+      </tr>
+
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let user of users">
+
+        <td>{{ user.id }}</td>
+
+        <td>{{ user.first_name }}</td>
+
+        <td>{{ user.last_name }}</td>
+
+        <td>{{ user.email }}</td>
+
+        <td>
+
+          <button
+            class="edit-btn"
+            (click)="editUser(user)">
+            Actualizar
+          </button>
+
+          <button
+            class="delete-btn"
+            (click)="deleteUser(user.id)">
+            Eliminar
+          </button>
+
+        </td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>

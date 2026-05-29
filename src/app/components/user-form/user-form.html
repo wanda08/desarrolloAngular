@@ -1,0 +1,42 @@
+<div class="form-container">
+  <h2>Formulario de Usuario</h2>
+
+  <form (ngSubmit)="onSubmit()">
+
+    <input
+      type="text"
+      placeholder="Nombre"
+      [(ngModel)]="user.first_name"
+      name="first_name"
+      required
+    />
+
+    <input
+      type="text"
+      placeholder="Apellido"
+      [(ngModel)]="user.last_name"
+      name="last_name"
+      required
+    />
+
+    <input
+      type="email"
+      placeholder="Correo"
+      [(ngModel)]="user.email"
+      name="email"
+      required
+    />
+
+   <button
+  type="submit"
+  [disabled]="!editMode ||
+  !user.first_name ||
+  !user.last_name ||
+  !user.email">
+
+  Guardar Cambios
+
+</button>
+
+  </form>
+</div>
